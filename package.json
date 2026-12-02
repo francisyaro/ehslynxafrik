@@ -1,0 +1,47 @@
+{
+  "name": "ehs-lynx-afrik",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plateforme digitale unifiée EHS LYNX AFRIK — Cabinet international d'hygiène industrielle & environnementale, Catalogue de métrologie, Demandes commerciales & LYNX Academy (OHTA)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint src tests",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css}\" \"tests/**/*.{ts,tsx}\"",
+    "format:check": "prettier --check \"src/**/*.{ts,tsx,css}\" \"tests/**/*.{ts,tsx}\"",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --pool=forks",
+    "test:unit": "vitest run tests/unit --pool=forks",
+    "test:integration": "vitest run tests/integration --pool=forks",
+    "test:migrations": "vitest run supabase/tests --pool=forks",
+    "test:e2e": "playwright test",
+    "check:secrets": "node scripts/check-secrets.mjs",
+    "check:env": "node scripts/check-env.mjs",
+    "ci:validate": "npm run typecheck && npm run lint && npm run format:check && npm run check:secrets && npm run test && npm run test:migrations && npm run build"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.475.0",
+    "next": "^15.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-hook-form": "^7.54.2",
+    "tailwind-merge": "^3.0.2",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.0",
+    "@tailwindcss/postcss": "^4.0.9",
+    "@types/node": "^22.13.5",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "eslint": "^9.21.0",
+    "prettier": "^3.5.3",
+    "tailwindcss": "^4.0.9",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.26.0",
+    "vitest": "^3.0.7"
+  }
+}

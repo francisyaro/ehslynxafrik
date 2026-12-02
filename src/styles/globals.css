@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+
+@layer base {
+  :root {
+    --lynx-navy: #0a192f;
+    --lynx-emerald: #047857;
+    --lynx-gold: #d97706;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #f8fafc;
+    color: #0f172a;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+}
