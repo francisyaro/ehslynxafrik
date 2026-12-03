@@ -2,9 +2,11 @@
 
 @layer base {
   :root {
-    --lynx-navy: #0a192f;
-    --lynx-emerald: #047857;
-    --lynx-gold: #d97706;
+    --lynx-bg: #f4f6f4;
+    --lynx-surface: #ffffff;
+    --lynx-forest: #1b5241;
+    --lynx-forest-dark: #133b2e;
+    --lynx-ink: #16241f;
   }
 
   html {
@@ -12,8 +14,12 @@
   }
 
   body {
-    background-color: #f8fafc;
-    color: #0f172a;
+    background-color: #f4f6f4;
+    color: #16241f;
     font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
   }
+}
+
+.font-editorial {
+  font-family: Georgia, Cambria, 'Times New Roman', Times, serif;
 }
