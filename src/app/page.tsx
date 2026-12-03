@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import { INSTITUTIONAL_SERVICES } from '@/lib/data/institutional';
 import { BRANDS } from '@/lib/data/catalog';
+import { HeroCarousel } from '@/components/HeroCarousel';
 
 const HOME_EXPERTISES = INSTITUTIONAL_SERVICES.slice(0, 6);
 
@@ -55,106 +56,35 @@ const SECTORS_LIST = [
 export default function HomePage() {
   return (
     <div className="bg-[#f4f6f4] text-[#16241f]">
-      {/* 1. SPLIT HERO */}
-      <section className="border-b border-slate-200/80 bg-[#f7f9f7]">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center lg:grid-cols-12">
-          <div className="px-4 py-14 sm:px-6 lg:col-span-6 lg:py-20 lg:pr-12">
-            <div className="inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.18em] text-[#1b5241]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#1b5241]" />
-              Hygiène Industrielle &amp; Environnementale
+      {/* 1. HERO CAROUSEL (7 SLIDES) */}
+      <HeroCarousel />
+
+      {/* 2. PARTNERS STRIP — LARGE LOGOS EXACTLY AS REFERENCE */}
+      <section className="border-b border-slate-200/80 bg-white py-8">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-6 px-4 sm:px-6 lg:grid-cols-12">
+          <div className="lg:col-span-3">
+            <div className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#1b5241]">
+              MARQUES PARTENAIRES
             </div>
-            <h1 className="mt-4 text-4xl font-semibold tracking-tight text-[#16241f] sm:text-5xl lg:leading-[1.12]">
-              Mesurer avec précision.
-              <br />
-              <span className="font-editorial italic font-normal text-[#1b5241]">
-                Prévenir avec confiance.
-              </span>
-            </h1>
-            <p className="mt-5 max-w-lg text-sm leading-relaxed text-slate-600 sm:text-base">
-              Branche africaine du cabinet américain <strong>EHS LYNX LLC</strong>. Nous assistons
-              les entreprises et organisations dans l&apos;évaluation des risques d&apos;exposition,
-              la métrologie de précision et la certification internationale{' '}
-              <strong>iCertOHTA</strong>.
-            </p>
-            <div className="mt-8 flex flex-wrap items-center gap-3">
-              <Link
-                href="/expertises"
-                className="inline-flex items-center gap-2 rounded-md bg-[#1b5241] px-5 py-3 text-xs font-semibold text-white hover:bg-[#133b2e] transition-colors"
-              >
-                <span>Découvrir nos expertises</span>
-                <ArrowRight className="h-3.5 w-3.5" />
-              </Link>
-              <Link
-                href="/produits"
-                className="inline-flex items-center gap-1.5 rounded-md border border-slate-300 bg-white px-5 py-3 text-xs font-semibold text-[#16241f] hover:border-[#1b5241] transition-colors"
-              >
-                <span>Voir nos équipements</span>
-                <ArrowUpRight className="h-3.5 w-3.5 text-slate-500" />
-              </Link>
+            <div className="mt-1 text-sm font-semibold text-[#16241f]">
+              Des fabricants de référence
             </div>
           </div>
 
-          <div className="relative h-full min-h-[340px] border-t border-slate-200 bg-white p-6 lg:col-span-6 lg:border-l lg:border-t-0 lg:p-10 flex items-center justify-center">
-            <div className="grid grid-cols-2 gap-4 w-full max-w-lg">
-              <div className="rounded-xl border border-slate-200 bg-[#f7f9f7] p-4 flex flex-col items-center justify-center">
-                <img
-                  src="/products/svantek-noise-monitoring.png"
-                  alt="Métrologie acoustique SVANTEK"
-                  className="h-32 w-auto object-contain"
-                />
-                <span className="mt-2 text-[11px] font-semibold text-slate-600">
-                  Bruit &amp; Vibrations
-                </span>
-              </div>
-              <div className="rounded-xl border border-slate-200 bg-[#f7f9f7] p-4 flex flex-col items-center justify-center">
-                <img
-                  src="/products/quantifit2.png"
-                  alt="Fit-Testing QuantiFit2 OHD"
-                  className="h-32 w-auto object-contain"
-                />
-                <span className="mt-2 text-[11px] font-semibold text-slate-600">
-                  Fit-Testing Respiratoire
-                </span>
-              </div>
-              <div className="rounded-xl border border-slate-200 bg-[#f7f9f7] p-4 flex flex-col items-center justify-center">
-                <img
-                  src="/products/gilair-plus.png"
-                  alt="Pompe d'échantillonnage GilAir Plus"
-                  className="h-28 w-auto object-contain"
-                />
-                <span className="mt-2 text-[11px] font-semibold text-slate-600">
-                  Échantillonnage d&apos;air
-                </span>
-              </div>
-              <div className="rounded-xl border border-slate-200 bg-[#f7f9f7] p-4 flex flex-col items-center justify-center">
-                <img
-                  src="/products/band-v2.jpg"
-                  alt="SlateSafety BAND V2"
-                  className="h-28 w-auto object-contain rounded-md"
-                />
-                <span className="mt-2 text-[11px] font-semibold text-slate-600">
-                  Stress Thermique
-                </span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 2. PARTNERS STRIP */}
-      <section className="border-b border-slate-200/80 bg-white py-5">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-6 px-4 sm:px-6">
-          <div className="text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-400">
-            PARTENAIRES
-          </div>
-          <div className="flex flex-wrap items-center gap-8 sm:gap-12">
-            {BRANDS.filter((b) => b.logo).map((brand) => (
-              <img
+          <div className="grid grid-cols-2 items-center gap-6 sm:grid-cols-4 lg:col-span-9">
+            {BRANDS.filter((b) => b.logo).map((brand, idx, arr) => (
+              <div
                 key={brand.id}
-                src={brand.logo}
-                alt={brand.name}
-                className="h-7 w-auto object-contain opacity-85 hover:opacity-100 transition-opacity"
-              />
+                className={`flex items-center justify-center px-4 py-2 ${
+                  idx < arr.length - 1 ? 'sm:border-r sm:border-slate-200' : ''
+                }`}
+              >
+                <img
+                  src={brand.logo}
+                  alt={brand.name}
+                  className="h-12 w-auto max-w-[170px] object-contain sm:h-14"
+                />
+              </div>
             ))}
           </div>
         </div>
