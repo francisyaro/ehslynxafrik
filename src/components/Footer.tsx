@@ -4,12 +4,12 @@ import { SITE_INFO } from '@/lib/data/institutional';
 
 export function Footer() {
   return (
-    <footer className="border-t border-slate-200 bg-[#f4f6f4] text-[#16241f]">
+    <footer className="border-t border-slate-200/80 bg-[#f4f6f4] text-[#16241f]">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           {/* Left CTA block */}
           <div className="space-y-4 md:col-span-6">
-            <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-500">
+            <div className="text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-400">
               CONSTRUISONS DES ENVIRONNEMENTS PLUS SÛRS
             </div>
             <h2 className="text-3xl font-semibold tracking-tight text-[#16241f] sm:text-4xl">
@@ -32,10 +32,10 @@ export function Footer() {
 
           {/* Middle column */}
           <div className="space-y-3 md:col-span-3">
-            <h3 className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">
+            <h3 className="text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-400">
               EXPLORER
             </h3>
-            <ul className="space-y-2.5 text-xs font-medium text-slate-700">
+            <ul className="space-y-2.5 text-xs font-medium text-slate-600">
               <li>
                 <Link href="/expertises" className="hover:text-[#1b5241] transition-colors">
                   Nos expertises
@@ -47,7 +47,7 @@ export function Footer() {
                   className="inline-flex items-center gap-1 hover:text-[#1b5241] transition-colors"
                 >
                   <span>Boutique en ligne</span>
-                  <ArrowUpRight className="h-3 w-3 text-slate-400" />
+                  <ArrowUpRight className="h-3 w-3 text-[#1b5241]" />
                 </Link>
               </li>
               <li>
@@ -56,7 +56,7 @@ export function Footer() {
                   className="inline-flex items-center gap-1 hover:text-[#1b5241] transition-colors"
                 >
                   <span>LYNX Academy</span>
-                  <ArrowUpRight className="h-3 w-3 text-slate-400" />
+                  <ArrowUpRight className="h-3 w-3 text-[#1b5241]" />
                 </Link>
               </li>
               <li>
@@ -69,10 +69,10 @@ export function Footer() {
 
           {/* Right column */}
           <div className="space-y-3 md:col-span-3">
-            <h3 className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">
+            <h3 className="text-[10px] font-semibold uppercase tracking-[0.18em] text-slate-400">
               EN SAVOIR PLUS
             </h3>
-            <ul className="space-y-2.5 text-xs font-medium text-slate-700">
+            <ul className="space-y-2.5 text-xs font-medium text-slate-600">
               <li>
                 <Link href="/ressources" className="hover:text-[#1b5241] transition-colors">
                   Ressources
@@ -90,7 +90,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/connexion" className="hover:text-[#1b5241] transition-colors">
-                  Informations légales &amp; Portail
+                  Informations légales
                 </Link>
               </li>
             </ul>
@@ -98,17 +98,17 @@ export function Footer() {
         </div>
 
         {/* Bottom brand & contact strip */}
-        <div className="mt-12 flex flex-col justify-between gap-4 border-t border-slate-200/80 pt-6 sm:flex-row sm:items-center">
+        <div className="mt-14 flex flex-col justify-between gap-4 border-t border-slate-200/80 pt-6 sm:flex-row sm:items-center">
           <div>
             <div className="text-sm font-extrabold tracking-tight text-[#16241f]">
-              EHS<span className="text-[#1b5241]">LYNX</span> AFRIK
+              EHS <span className="text-[#1b5241]">LYNX</span> AFRIK
             </div>
             <div className="text-[11px] text-slate-500">
               Hygiène industrielle &amp; environnementale
             </div>
           </div>
 
-          <div className="flex flex-wrap items-center gap-5 text-xs text-slate-600">
+          <div className="flex flex-wrap items-center gap-6 text-xs text-slate-600">
             <a
               href={`mailto:${SITE_INFO.email}`}
               className="inline-flex items-center gap-1.5 hover:text-[#1b5241]"
