@@ -25,7 +25,7 @@ const SLIDES: HeroSlide[] = [
     description:
       "Une instrumentation dédiée à l'évaluation des expositions professionnelles et aux mesures sur le terrain.",
     primaryCtaLabel: 'Découvrir la boutique',
-    primaryCtaHref: '/produits',
+    primaryCtaHref: 'https://www.lynxafrik.shop/',
     image: '/images/slides/slide-01-metrologie.webp',
     imageCaption: 'INSTRUMENTS DE MÉTROLOGIE',
   },
@@ -97,7 +97,7 @@ const SLIDES: HeroSlide[] = [
     description:
       'Avec LYNX Academy, renforcez les compétences de vos équipes en hygiène industrielle, sécurité et environnement.',
     primaryCtaLabel: 'Accéder à LYNX Academy',
-    primaryCtaHref: '/lynx-academy',
+    primaryCtaHref: 'https://lynx-academy.vercel.app/',
     image: '/images/slides/slide-07-formation.webp',
     imageCaption: 'FORMATION PROFESSIONNELLE',
   },

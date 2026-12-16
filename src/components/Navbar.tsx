@@ -9,8 +9,8 @@ import { useQuoteCart } from '@/context/QuoteCartContext';
 const MENU_ITEMS = [
   { href: '/', label: 'Accueil', externalArrow: false },
   { href: '/expertises', label: 'Expertises', externalArrow: false },
-  { href: '/produits', label: 'Boutique', externalArrow: true },
-  { href: '/lynx-academy', label: 'LYNX Academy', externalArrow: true },
+  { href: 'https://www.lynxafrik.shop/', label: 'Boutique', externalArrow: true },
+  { href: 'https://lynx-academy.vercel.app/', label: 'LYNX Academy', externalArrow: true },
   { href: '/a-propos', label: 'À propos', externalArrow: false },
   { href: '/ressources', label: 'Ressources', externalArrow: false },
 ];
@@ -61,8 +61,10 @@ export function Navbar() {
 
         <nav className="hidden lg:flex items-center gap-6" aria-label="Navigation principale">
           {MENU_ITEMS.map((item) => {
-            const active =
-              item.href === '/'
+            const isExternal = item.href.startsWith('http');
+            const active = isExternal
+              ? false
+              : item.href === '/'
                 ? pathname === '/'
                 : pathname.startsWith(item.href) ||
                   (item.href === '/expertises' && pathname.startsWith('/services'));
@@ -70,6 +72,7 @@ export function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
+                {...(isExternal ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                 className={`inline-flex items-center gap-1 border-b-2 py-1 text-[13px] font-medium transition-colors ${
                   active
                     ? 'border-[#1b5241] text-[#16241f] font-semibold'
@@ -111,6 +114,9 @@ export function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
+                {...(item.href.startsWith('http')
+                  ? { target: '_blank', rel: 'noopener noreferrer' }
+                  : {})}
                 onClick={() => setMobileOpen(false)}
                 className="flex items-center justify-between rounded-md px-3 py-2.5 text-sm font-medium text-slate-700 hover:bg-[#f4f6f4]"
               >

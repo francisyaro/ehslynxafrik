@@ -59,7 +59,7 @@ const ACTION_DOMAINS = [
     num: '06 / 06',
     title: 'Formation & compétences',
     description: 'Faire progresser les compétences de vos équipes avec LYNX Academy.',
-    href: '/lynx-academy',
+    href: 'https://lynx-academy.vercel.app/',
     icon: BookOpen,
   },
 ];
@@ -279,7 +279,7 @@ export default function HomePage() {
             </p>
             <div className="pt-2 space-y-2">
               <Link
-                href="/produits"
+                href="https://www.lynxafrik.shop/" target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-md bg-[#1b5241] px-5 py-3 text-xs font-semibold text-white hover:bg-[#133b2e] transition-colors"
               >
                 <span>Découvrir la boutique</span>
@@ -293,7 +293,7 @@ export default function HomePage() {
 
           <div className="lg:col-span-6">
             <Link
-              href="/produits"
+              href="https://www.lynxafrik.shop/" target="_blank" rel="noopener noreferrer"
               className="group block rounded-md border border-slate-200 bg-white p-8 shadow-sm transition-all hover:border-[#1b5241]/60"
             >
               <div className="flex items-center justify-between">
@@ -397,7 +397,7 @@ export default function HomePage() {
                 </p>
                 <div className="pt-2 space-y-2">
                   <Link
-                    href="/lynx-academy"
+                    href="https://lynx-academy.vercel.app/" target="_blank" rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 rounded-md bg-[#5b21b6] px-5 py-3 text-xs font-semibold text-white hover:bg-[#4c1d95] transition-colors"
                   >
                     <span>Découvrir LYNX Academy</span>
@@ -411,7 +411,7 @@ export default function HomePage() {
 
               <div className="lg:col-span-5">
                 <Link
-                  href="/lynx-academy"
+                  href="https://lynx-academy.vercel.app/" target="_blank" rel="noopener noreferrer"
                   className="block overflow-hidden rounded-xl border border-purple-200 bg-white shadow-xs hover:shadow-md transition-all"
                 >
                   <div className="flex items-center justify-center p-8">
@@ -432,7 +432,7 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
             <Link
-              href="/lynx-academy"
+              href="https://lynx-academy.vercel.app/" target="_blank" rel="noopener noreferrer"
               className="group rounded-xl border border-slate-200 bg-white p-6 hover:border-[#5b21b6]/50 transition-colors"
             >
               <div className="flex items-start justify-between">
@@ -451,7 +451,7 @@ export default function HomePage() {
             </Link>
 
             <Link
-              href="/lynx-academy#webinaires"
+              href="https://lynx-academy.vercel.app/" target="_blank" rel="noopener noreferrer"
               className="group rounded-xl border border-slate-200 bg-white p-6 hover:border-[#5b21b6]/50 transition-colors"
             >
               <div className="flex items-start justify-between">
@@ -470,7 +470,7 @@ export default function HomePage() {
             </Link>
 
             <Link
-              href="/lynx-academy#bibliotheque"
+              href="https://lynx-academy.vercel.app/" target="_blank" rel="noopener noreferrer"
               className="group rounded-xl border border-slate-200 bg-white p-6 hover:border-[#5b21b6]/50 transition-colors"
             >
               <div className="flex items-start justify-between">

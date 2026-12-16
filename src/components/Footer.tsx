@@ -43,7 +43,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/produits"
+                  href="https://www.lynxafrik.shop/" target="_blank" rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 hover:text-[#1b5241] transition-colors"
                 >
                   <span>Boutique en ligne</span>
@@ -52,7 +52,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/lynx-academy"
+                  href="https://lynx-academy.vercel.app/" target="_blank" rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 hover:text-[#1b5241] transition-colors"
                 >
                   <span>LYNX Academy</span>
